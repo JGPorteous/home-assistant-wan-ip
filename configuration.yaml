@@ -1,0 +1,8 @@
+# Sample configuration.yaml for Home Assistant
+
+command_line:
+  - sensor:
+      unique_id: wan_ip_address
+      name: WAN_IP_Address
+      command: "echo $(/root/scripts/get_public_ip.py)"
+      scan_interval: 300
